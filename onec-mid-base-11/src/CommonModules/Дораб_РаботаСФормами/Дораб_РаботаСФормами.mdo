@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="50c885eb-ee62-563a-ae6b-3a5d7bd01dc7">
+  <name>Дораб_РаботаСФормами</name>
+  <synonym>
+    <key>ru</key>
+    <value>Работа с формами (доработки)</value>
+  </synonym>
+  <comment>Дораб_ 27.11.2026 ДЗ 11-2: программная доработка форм документов (вызов из ПодключаемыеКоманды)</comment>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>
